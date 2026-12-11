@@ -1,0 +1,11 @@
+{
+  "path": "sweden/national/caselaw",
+  "name": "Sweden: case law",
+  "language": "sv",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "se/national/caselaw",
+  "coverage": "13,929 published decisions of the Swedish courts, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
